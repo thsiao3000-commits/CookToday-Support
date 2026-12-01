@@ -11,7 +11,7 @@
 ## 常見問題（FAQ）
 
 **Q：需要自備 API Key 嗎？**
-A：不一定，共有三種方式：（1）**Apple 裝置端**：支援 Apple Intelligence 的裝置（iPhone 15 Pro 以上，或 M1 以上的 iPad，iOS 26.1 以上並在系統設定開啟 Apple Intelligence）可免費、離線產生食譜，內容不離開裝置。（2）**Apple 雲端（Private Cloud Compute）**：同樣的裝置更新到 iOS 27 以上後可選用，不需要 API Key、不收費，但食材與偏好等內容會送到 Apple 的伺服器處理，每天有用量上限。（3）**自備 API Key**：在「設定」頁輸入 OpenAI、Anthropic（Claude）或 Groq 的金鑰，使用該公司的雲端模型。若您選了這三家卻沒有填任何金鑰，在支援的裝置上 App 會自動改用 Apple 雲端，並在結果頁註明；不支援的裝置則會請您先填金鑰。AI 圖片生成一律需要 OpenAI API Key。
+A：不一定，共有三種方式：（1）**Apple 裝置端**：支援 Apple Intelligence 的裝置（iPhone 15 Pro 以上，或 M1 以上的 iPad，iOS 26.1 以上並在系統設定開啟 Apple Intelligence）可免費、離線產生食譜，內容不離開裝置。（2）**Apple 雲端（Private Cloud Compute）**：同樣的裝置更新到 iOS 27 以上後可選用，不需要 API Key、不收費，但食材與偏好等內容會送到 Apple 的伺服器處理，每天有用量上限。（3）**自備 API Key**：在「設定」頁輸入 OpenAI、Anthropic（Claude）或 Groq 的金鑰，使用該公司的雲端模型。若您選了這三家卻沒有填任何金鑰，在支援的裝置上 App 會自動改用 Apple 雲端，並在結果頁註明；不支援的裝置則會請您先填金鑰。AI 圖片生成使用 OpenAI，需要 OpenAI API Key；支援 Apple Intelligence 的裝置也可以在「設定」改選 Apple 的 Image Playground（不需金鑰，在系統面板裡挑圖）；沒有 OpenAI 金鑰時會自動改用它。Image Playground 由 Apple 提供，每台裝置有 Apple 訂的每日用量上限。
 
 **Q：支援哪些語言？**
 A：App 介面支援繁體中文、English、日本語、한국어，可在設定中即時切換，無需重新啟動。
@@ -66,7 +66,7 @@ A：我們沒有自己的伺服器，App 不需要註冊帳號，也沒有內建
 **想讓內容完全不離開裝置**：在「設定」選「Apple 裝置端」，並且不要填任何 API Key。
 
 **其他連線**
-- AI 圖片生成：把菜名或食材名稱送到 OpenAI（需 OpenAI 金鑰）。
+- AI 圖片生成：有 OpenAI 金鑰時，把菜名或食材名稱送到 OpenAI。選了 Image Playground、或沒有金鑰時，支援的裝置改開 Apple 的 Image Playground 系統面板，菜名或食材名稱會交給這個系統面板，圖片由 Apple 的功能產生（Apple 說明這類功能使用伺服器端模型），您在面板裡選好才會存進 App。
 - 模型價目表：App 每天最多一次從 GitHub Pages 下載公開的價目表，用來估算費用，不會送出您的任何資料。
 - 所有連線皆透過 HTTPS 加密傳輸。
 
